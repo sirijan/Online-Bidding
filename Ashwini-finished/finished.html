@@ -1,0 +1,553 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BETTING - Finished Products</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bzf-body">
+
+    <!-- NAVBAR -->
+    <header class="bzf-header">
+        <nav class="bzf-navbar">
+
+            <a href="index.html" class="bzf-logo">
+                BETTING<span></span>
+            </a>
+
+            <ul class="bzf-nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="upcoming.html">Upcoming</a></li>
+                <li><a href="ongoing.html">Ongoing</a></li>
+                <li><a href="finished.html" class="bzf-active">Finished</a></li>
+                <li><a href="canceled.html">Canceled</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+
+            <button class="bzf-menu-btn" id="bzfMenuBtn">☰</button>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="bzf-hero">
+
+        <div class="bzf-hero-content">
+
+            <span class="bzf-small-title">BETZONE AUCTION CENTER</span>
+
+            <h1>Finished <span>Products</span></h1>
+
+            <p>
+                Explore completed vehicle auctions and discover
+                the final winning prices.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="bzf-container">
+
+        <!-- HEADING -->
+        <div class="bzf-section-heading">
+
+            <div>
+                <h2>Completed Auctions</h2>
+                <p>Successfully completed car and bike auctions</p>
+            </div>
+
+            <span class="bzf-total-badge" id="bzfTotalProducts">
+                8 Products
+            </span>
+
+        </div>
+
+
+        <!-- SEARCH AND FILTER -->
+        <div class="bzf-filter-section">
+
+            <div class="bzf-search-box">
+                <span>🔍</span>
+
+                <input
+                    type="text"
+                    id="bzfSearch"
+                    placeholder="Search cars, bikes or brands..."
+                >
+            </div>
+
+            <select id="bzfCategoryFilter" class="bzf-category-filter">
+
+                <option value="all">All Products</option>
+                <option value="car">Cars</option>
+                <option value="bike">Bikes</option>
+
+            </select>
+
+        </div>
+
+
+        <!-- PRODUCTS GRID -->
+        <div class="bzf-product-grid" id="bzfProductGrid">
+
+
+            <!-- PRODUCT 1 -->
+            <div class="bzf-product-card" data-category="car">
+
+                <div class="bzf-image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=700"
+                        alt="BMW car"
+                    >
+
+                    <span class="bzf-finished-label">✓ Finished</span>
+
+                </div>
+
+                <div class="bzf-product-info">
+
+                    <span class="bzf-category-tag">CAR</span>
+
+                    <h3>BMW 3 Series</h3>
+
+                    <p class="bzf-product-description">
+                        Luxury Sedan | 2023 Model
+                    </p>
+
+                    <div class="bzf-price-details">
+
+                        <div>
+                            <small>Starting Price</small>
+                            <strong>₹25,00,000</strong>
+                        </div>
+
+                        <div>
+                            <small>Winning Price</small>
+                            <strong class="bzf-winning-price">₹32,50,000</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="bzf-winner-details">
+                        🏆 Winner: Rahul
+                    </div>
+
+                    <div class="bzf-product-footer">
+                        <span>Completed Auction</span>
+                        <span class="bzf-status">Finished</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 2 -->
+            <div class="bzf-product-card" data-category="bike">
+
+                <div class="bzf-image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=700"
+                        alt="Royal Enfield bike"
+                    >
+
+                    <span class="bzf-finished-label">✓ Finished</span>
+
+                </div>
+
+                <div class="bzf-product-info">
+
+                    <span class="bzf-category-tag">BIKE</span>
+
+                    <h3>Royal Enfield Classic 350</h3>
+
+                    <p class="bzf-product-description">
+                        Cruiser Bike | 2024 Model
+                    </p>
+
+                    <div class="bzf-price-details">
+
+                        <div>
+                            <small>Starting Price</small>
+                            <strong>₹1,50,000</strong>
+                        </div>
+
+                        <div>
+                            <small>Winning Price</small>
+                            <strong class="bzf-winning-price">₹1,85,000</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="bzf-winner-details">
+                        🏆 Winner: Arjun
+                    </div>
+
+                    <div class="bzf-product-footer">
+                        <span>Completed Auction</span>
+                        <span class="bzf-status">Finished</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 3 -->
+            <div class="bzf-product-card" data-category="car">
+
+                <div class="bzf-image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=700"
+                        alt="Mercedes Benz car"
+                    >
+
+                    <span class="bzf-finished-label">✓ Finished</span>
+
+                </div>
+
+                <div class="bzf-product-info">
+
+                    <span class="bzf-category-tag">CAR</span>
+
+                    <h3>Mercedes Benz C-Class</h3>
+
+                    <p class="bzf-product-description">
+                        Luxury Sedan | 2022 Model
+                    </p>
+
+                    <div class="bzf-price-details">
+
+                        <div>
+                            <small>Starting Price</small>
+                            <strong>₹35,00,000</strong>
+                        </div>
+
+                        <div>
+                            <small>Winning Price</small>
+                            <strong class="bzf-winning-price">₹42,00,000</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="bzf-winner-details">
+                        🏆 Winner: Karthik
+                    </div>
+
+                    <div class="bzf-product-footer">
+                        <span>Completed Auction</span>
+                        <span class="bzf-status">Finished</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 4 -->
+            <div class="bzf-product-card" data-category="bike">
+
+                <div class="bzf-image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=700"
+                        alt="KTM bike"
+                    >
+
+                    <span class="bzf-finished-label">✓ Finished</span>
+
+                </div>
+
+                <div class="bzf-product-info">
+
+                    <span class="bzf-category-tag">BIKE</span>
+
+                    <h3>KTM Duke 390</h3>
+
+                    <p class="bzf-product-description">
+                        Sports Bike | 2023 Model
+                    </p>
+
+                    <div class="bzf-price-details">
+
+                        <div>
+                            <small>Starting Price</small>
+                            <strong>₹2,50,000</strong>
+                        </div>
+
+                        <div>
+                            <small>Winning Price</small>
+                            <strong class="bzf-winning-price">₹3,10,000</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="bzf-winner-details">
+                        🏆 Winner: Vijay
+                    </div>
+
+                    <div class="bzf-product-footer">
+                        <span>Completed Auction</span>
+                        <span class="bzf-status">Finished</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 5 -->
+            <div class="bzf-product-card" data-category="car">
+
+                <div class="bzf-image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=700"
+                        alt="Toyota car"
+                    >
+
+                    <span class="bzf-finished-label">✓ Finished</span>
+
+                </div>
+
+                <div class="bzf-product-info">
+
+                    <span class="bzf-category-tag">CAR</span>
+
+                    <h3>Toyota Fortuner</h3>
+
+                    <p class="bzf-product-description">
+                        SUV | 2023 Model
+                    </p>
+
+                    <div class="bzf-price-details">
+
+                        <div>
+                            <small>Starting Price</small>
+                            <strong>₹30,00,000</strong>
+                        </div>
+
+                        <div>
+                            <small>Winning Price</small>
+                            <strong class="bzf-winning-price">₹38,00,000</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="bzf-winner-details">
+                        🏆 Winner: Sanjay
+                    </div>
+
+                    <div class="bzf-product-footer">
+                        <span>Completed Auction</span>
+                        <span class="bzf-status">Finished</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 6 -->
+            <div class="bzf-product-card" data-category="bike">
+
+                <div class="bzf-image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=700"
+                        alt="Yamaha bike"
+                    >
+
+                    <span class="bzf-finished-label">✓ Finished</span>
+
+                </div>
+
+                <div class="bzf-product-info">
+
+                    <span class="bzf-category-tag">BIKE</span>
+
+                    <h3>Yamaha R15</h3>
+
+                    <p class="bzf-product-description">
+                        Sports Bike | 2024 Model
+                    </p>
+
+                    <div class="bzf-price-details">
+
+                        <div>
+                            <small>Starting Price</small>
+                            <strong>₹1,50,000</strong>
+                        </div>
+
+                        <div>
+                            <small>Winning Price</small>
+                            <strong class="bzf-winning-price">₹1,95,000</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="bzf-winner-details">
+                        🏆 Winner: Praveen
+                    </div>
+
+                    <div class="bzf-product-footer">
+                        <span>Completed Auction</span>
+                        <span class="bzf-status">Finished</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 7 -->
+            <div class="bzf-product-card" data-category="car">
+
+                <div class="bzf-image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=700"
+                        alt="Porsche car"
+                    >
+
+                    <span class="bzf-finished-label">✓ Finished</span>
+
+                </div>
+
+                <div class="bzf-product-info">
+
+                    <span class="bzf-category-tag">CAR</span>
+
+                    <h3>Porsche 911</h3>
+
+                    <p class="bzf-product-description">
+                        Sports Car | 2023 Model
+                    </p>
+
+                    <div class="bzf-price-details">
+
+                        <div>
+                            <small>Starting Price</small>
+                            <strong>₹1,20,00,000</strong>
+                        </div>
+
+                        <div>
+                            <small>Winning Price</small>
+                            <strong class="bzf-winning-price">₹1,45,00,000</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="bzf-winner-details">
+                        🏆 Winner: Akash
+                    </div>
+
+                    <div class="bzf-product-footer">
+                        <span>Completed Auction</span>
+                        <span class="bzf-status">Finished</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 8 -->
+            <div class="bzf-product-card" data-category="bike">
+
+                <div class="bzf-image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=700"
+                        alt="Kawasaki bike"
+                    >
+
+                    <span class="bzf-finished-label">✓ Finished</span>
+
+                </div>
+
+                <div class="bzf-product-info">
+
+                    <span class="bzf-category-tag">BIKE</span>
+
+                    <h3>Kawasaki Ninja</h3>
+
+                    <p class="bzf-product-description">
+                        Sports Bike | 2023 Model
+                    </p>
+
+                    <div class="bzf-price-details">
+
+                        <div>
+                            <small>Starting Price</small>
+                            <strong>₹4,00,000</strong>
+                        </div>
+
+                        <div>
+                            <small>Winning Price</small>
+                            <strong class="bzf-winning-price">₹4,75,000</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="bzf-winner-details">
+                        🏆 Winner: Dinesh
+                    </div>
+
+                    <div class="bzf-product-footer">
+                        <span>Completed Auction</span>
+                        <span class="bzf-status">Finished</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- NO PRODUCTS -->
+        <div class="bzf-no-results" id="bzfNoResults">
+
+            <span>🔍</span>
+
+            <h3>No Products Found</h3>
+
+            <p>Try another product name or category.</p>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="bzf-footer">
+
+        <h2>BET<span>ZONE</span></h2>
+
+        <p>Explore. Bid. Win.</p>
+
+        <p class="bzf-copyright">
+            © 2026 BETZONE. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
