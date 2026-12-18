@@ -1,7 +1,5 @@
 
-// ======================================
 // 1. AUCTION DATA - 10 PRODUCTS
-// ======================================
 
 const initialAuctions = [
 
@@ -128,9 +126,7 @@ const initialAuctions = [
 ];
 
 
-// ======================================
 // 2. LOCAL STORAGE
-// ======================================
 
 const STORAGE_KEY = "auctionData";
 const DISPLAY_LIMIT = 10;
@@ -224,9 +220,10 @@ function loadAuctions() {
                     Number(savedAuction.currentBid) || initialAuction.currentBid
                 ),
                 highestBidder: savedAuction.highestBidder || null,
-                startTime: now,
-                endTime: now + initialAuction.duration * 1000,
-                status: "ongoing"
+                startTime: Number(savedAuction.startTime) || now,
+                endTime: Number(savedAuction.endTime) || now,
+                finishedAt: savedAuction.finishedAt || now,
+                status: "finished"
             };
         });
 
@@ -251,9 +248,6 @@ function saveAuctions() {
 }
 
 // Dom elements
-// ======================================
-// 3. ELEMENTS
-// ======================================
 
 const auctionContainer =
     document.getElementById("auctionContainer");
@@ -330,9 +324,7 @@ const detailBidError =
 let selectedAuctionId = null;
 
 
-// ======================================
-// 4. PRICE FORMAT
-// ======================================
+// 4. price and time formatting
 
 function formatPrice(price) {
 
@@ -407,9 +399,7 @@ function closeAuctionDetails() {
 }
 
 
-// ======================================
 // 5. UPDATE EXPIRED AUCTIONS
-// ======================================
 
 function checkExpiredAuctions() {
 
@@ -439,9 +429,7 @@ function checkExpiredAuctions() {
 }
 
 
-// ======================================
 // 6. RENDER AUCTION CARDS
-// ======================================
 
 function renderAuctions() {
 
@@ -649,6 +637,9 @@ function updateTimers() {
             saveAuctions();
 
             renderAuctions();
+
+            window.location.href =
+                `../finishedAuction/index.html?id=${auction.id}`;
 
             return;
 
