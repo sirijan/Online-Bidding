@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <form id="registerForm">
+        <h2>Register</h2>
+        <input type="text" placeholder="Name" required id="name">
+        <input type="text" placeholder="UserName" required id="username">
+        <input type="password" placeholder="Password" required id="password">
+        <input type="password" placeholder="Confirm Password" required id="confirmPassword">
+        <button type="submit">Register</button>
+        &nbsp; <a href="login.html">Go to login</a>
+    </form>
+
+<script>
+    document.getElementById("registerForm").addEventListener("submit", function(event){
+        event.preventDefault();
+        var name = document.getElementById("name").value;
+        var password = document.getElementById("password").value;
+        var confirmPassword = document.getElementById("confirmPassword").value;
+        var username = document.getElementById("username").value;
+
+        if(password !== confirmPassword){
+            alert("Password do not match");
+            return;
+        }
+        const user = {
+            name: name,
+            username: username,
+            password: password,
+        };
+        localStorage.setItem(username, JSON.stringify(user));
+        alert("Registration successful, please login");
+        window.location.href = "login.html";
+    });
+</script>
+</body>
+</html>
