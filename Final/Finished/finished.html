@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BidEasy - Finished Products</title>
+
+    <link rel="stylesheet" href="finished.css">
+    <link rel="stylesheet" href="../../shared-coffee.css">
+</head>
+
+<body class="bzf-body">
+
+    <!-- NAVBAR -->
+    <header class="bzf-header">
+        <nav class="bzf-navbar">
+
+            <a href="../../index.html" class="bzf-logo">
+                Bid<span>Easy</span>
+            </a>
+
+            <ul class="bzf-nav-links">
+                <li><a href="../../index.html">Home</a></li>
+                <li><a href="../Upcomming/upcomming.html">Upcoming</a></li>
+                <li><a href="../Ongoing/ongoing.html">Ongoing</a></li>
+                <li><a href="./finished.html" class="bzf-active">Finished</a></li>
+                <li><a href="../../index.html#about">About</a></li>
+                <li><a href="../Login/Register/login.html">Login</a></li>
+            </ul>
+
+            <button class="bzf-menu-btn" id="bzfMenuBtn">☰</button>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="bzf-hero">
+
+        <div class="bzf-hero-content">
+
+            <span class="bzf-small-title">BIDEASY AUCTION CENTER</span>
+
+            <h1>Finished <span>Products</span></h1>
+
+            <p>
+                Explore completed auctions and discover
+                the final winning prices.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="bzf-container">
+
+        <!-- HEADING -->
+        <div class="bzf-section-heading">
+
+            <div>
+                <h2>Completed Auctions</h2>
+                <p>Successfully completed auctions and their winners</p>
+            </div>
+
+            <span class="bzf-total-badge" id="bzfTotalProducts">
+                0 Products
+            </span>
+
+        </div>
+
+
+        <!-- SEARCH AND FILTER -->
+        <div class="bzf-filter-section">
+
+            <div class="bzf-search-box">
+                <span>🔍</span>
+
+                <input type="text" id="bzfSearch" placeholder="Search products or categories...">
+            </div>
+
+            <!-- Options are filled by finished.js -->
+            <select id="bzfCategoryFilter" class="bzf-category-filter">
+                <option value="all">All Products</option>
+            </select>
+
+        </div>
+
+
+        <!-- PRODUCTS GRID (cards are created by finished.js) -->
+        <div class="bzf-product-grid" id="bzfProductGrid">
+        </div>
+
+
+        <!-- NO PRODUCTS -->
+        <div class="bzf-no-results" id="bzfNoResults">
+
+            <span>🔍</span>
+
+            <h3>No Products Found</h3>
+
+            <p>Try another product name or category.</p>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="bzf-footer">
+
+        <h2>Bid<span>Easy</span></h2>
+
+        <p>Explore. Bid. Win.</p>
+
+        <p class="bzf-copyright">
+            © 2026 BidEasy. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="finished.js"></script>
+
+</body>
+
+</html>

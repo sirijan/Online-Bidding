@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BidEasy | Upcoming Auctions</title>
+    <link rel="stylesheet" href="upcomming.css">
+    <link rel="stylesheet" href="../../shared-coffee.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">Bid<span>Easy</span></div>
+
+        <nav class="nav-links">
+            <a href="../../index.html">Home</a>
+            <a href="./upcomming.html" class="active">Upcoming</a>
+            <a href="../Ongoing/ongoing.html">Ongoing</a>
+            <a href="../Finished/finished.html">Finished</a>
+            <a href="../../index.html#about">About</a>
+        </nav>
+
+        <div class="nav-right">
+            <a href="../Login/Register/login.html" class="login-btn">Login</a>
+        </div>
+    </header>
+
+
+    <!-- PAGE HEADING -->
+    <section class="page-heading">
+        <p class="small-heading">EXPLORE WHAT'S NEXT</p>
+        <h1>Upcoming Auctions</h1>
+        <p>Discover products and get ready for your next bidding experience.</p>
+    </section>
+
+
+    <!-- TOTAL PRODUCTS -->
+    <section class="total-container">
+        <div>
+            <p class="total-label">AVAILABLE UPCOMING PRODUCTS</p>
+            <h2><span id="totalProducts">0</span> Products</h2>
+        </div>
+
+        <div class="total-icon">01 / BidEasy</div>
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-container">
+
+        <!-- CATEGORY SIDEBAR -->
+        <aside class="sidebar">
+            <h2>Categories</h2>
+            <div id="categoryList"></div>
+        </aside>
+
+
+        <!-- PRODUCT SECTION -->
+        <section class="products-section">
+
+            <div class="products-header">
+                <div>
+                    <h2 id="sectionTitle">All Products</h2>
+                    <p id="productCount">Showing 0 products</p>
+                </div>
+
+                <input type="text" id="searchInput" placeholder="Search products...">
+            </div>
+
+
+            <!-- VARIETY FILTER -->
+            <div class="variety-section">
+                <h3>Select Variety</h3>
+                <div id="varietyList" class="variety-list">
+                </div>
+            </div>
+
+
+            <!-- PRODUCTS -->
+            <div class="product-grid" id="productGrid">
+            </div>
+
+            <p id="noProducts" class="no-products">
+                No products found.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h2>BidEasy</h2>
+        <p>Discover Products. Explore Auctions. Experience Bidding.</p>
+        <p class="copyright">
+            © 2026 BidEasy. All Rights Reserved.
+        </p>
+    </footer>
+
+
+    <script src="upcomming.js"></script>
+
+</body>
+
+</html>
