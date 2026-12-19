@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIDORA | Admin Panel</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        h1 {
+            margin-bottom: 5px;
+        }
+
+        form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        form label {
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        form input,
+        form select {
+            width: 100%;
+            padding: 9px;
+            margin-top: 4px;
+            box-sizing: border-box;
+        }
+
+        .full {
+            grid-column: 1 / 3;
+        }
+
+        button {
+            padding: 10px 16px;
+            cursor: pointer;
+        }
+
+        #error {
+            color: brown;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 25px;
+            font-size: 14px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        img {
+            width: 60px;
+            height: 45px;
+            object-fit: cover;
+        }
+
+        .top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top">
+        <div>
+            <h1>Admin Panel</h1>
+            <p>Add products and set the time range. They move to Ongoing and Finished automatically.</p>
+        </div>
+        <div>
+            <a href="index.html">Home</a> |
+            <a href="#" id="logoutLink">Logout</a>
+        </div>
+    </div>
+
+    <form id="productForm">
+        <div>
+            <label>Product Name</label>
+            <input type="text" id="pName" required>
+        </div>
+        <div>
+            <label>Starting Price (₹)</label>
+            <input type="number" id="pPrice" min="1" required>
+        </div>
+        <div>
+            <label>Category</label>
+            <input type="text" id="pCategory" placeholder="Example: Vehicles" required>
+        </div>
+        <div>
+            <label>Variety</label>
+            <input type="text" id="pVariety" placeholder="Example: Cars" required>
+        </div>
+        <div class="full">
+            <label>Image URL 1 (from internet)</label>
+            <input type="url" id="pImage1" placeholder="https://..." required>
+        </div>
+        <div class="full">
+            <label>Image URL 2 (optional, used if image 1 does not load)</label>
+            <input type="url" id="pImage2" placeholder="https://...">
+        </div>
+        <div>
+            <label>Auction Start Time (goes to Ongoing)</label>
+            <input type="datetime-local" id="pStart" required>
+        </div>
+        <div>
+            <label>Auction End Time (goes to Finished)</label>
+            <input type="datetime-local" id="pEnd" required>
+        </div>
+        <p id="error" class="full"></p>
+        <button type="submit" class="full">Add Product</button>
+    </form>
+
+    <h2>All Products</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Image</th>
+                <th>Name</th>
+                <th>Category</th>
+                <th>Start</th>
+                <th>End</th>
+                <th>Price</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="adminTable"></tbody>
+    </table>
+
+    <script src="admin.js"></script>
+</body>
+
+</html>
