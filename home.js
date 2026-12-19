@@ -8,23 +8,30 @@ const indicators = document.querySelectorAll(".indicator");
 
 // Background images for the homepage
 const backgroundImages = [
-
-    "./cloths.jpg",
-    "./cars.jpg",
-    "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=1800",
-    "https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=1800"
-
+    "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=1800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=1800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1800&auto=format&fit=crop"
 ];
 
 // Store the current image number
 let currentImage = 0;
 
+// Preload all images so the slideshow does not show missing or blank slides
+backgroundImages.forEach(function (imageUrl) {
+    const image = new Image();
+    image.src = imageUrl;
+});
 
 // Change the background image
 function changeBackground() {
 
     hero.style.backgroundImage =
         `url("${backgroundImages[currentImage]}")`;
+
+    hero.style.backgroundRepeat = "no-repeat";
+    hero.style.backgroundPosition = "center";
+    hero.style.backgroundSize = "cover";
 
     // Remove active class from all indicators
     indicators.forEach(function (indicator) {
@@ -83,13 +90,13 @@ if (loggedUser) {
 
     loginBtn.addEventListener("click", function () {
         localStorage.removeItem("user");
-        window.location.href = "login.html";
+        window.location.href = "/Online-Bidding/Final/Login/Register/login.html";
     });
 
     // Admin gets a link to the admin panel
-    if (loggedUser.role === "admin") {
+    if (loggedUser.role === "admin" && profileBtn) {
         profileBtn.textContent = "Admin Panel";
-        profileBtn.href = "admin.html";
+        profileBtn.href = "/Online-Bidding/Final/Admin/admin.html";
     }
 
 }

@@ -1,9 +1,22 @@
 // ==================================
-// BIDORA FINISHED PRODUCTS JS
+// BIDEASY FINISHED PRODUCTS JS
 // Auctions whose end time is over are shown here
 // ==================================
 
-const STORAGE_KEY = "bidoraAuctions";
+const STORAGE_KEY = "bideasyAuctions";
+
+function formatDateTime(timestamp) {
+    const date = new Date(timestamp);
+    const day = String(date.getDate()).padStart(2, "0");
+    const month = String(date.getMonth() + 1).padStart(2, "0");
+    const year = date.getFullYear();
+    const hours = date.getHours();
+    const hour = hours % 12 || 12;
+    const minute = String(date.getMinutes()).padStart(2, "0");
+    const second = String(date.getSeconds()).padStart(2, "0");
+    const period = hours >= 12 ? "PM" : "AM";
+    return `${day}/${month}/${year}, ${hour}:${minute}:${second} ${period}`;
+}
 
 // HTML ELEMENTS
 
@@ -122,7 +135,7 @@ onerror="this.onerror=null;this.src='${item.image2 || ""}'"
 <h3>${item.name}</h3>
 
 <p class="bzf-product-description">
-${item.variety} | Ended: ${new Date(item.endTime).toLocaleString()}
+${item.variety} | Ended: ${formatDateTime(item.endTime)}
 </p>
 
 <div class="bzf-price-details">

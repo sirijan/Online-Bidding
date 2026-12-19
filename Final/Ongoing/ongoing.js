@@ -1,6 +1,24 @@
 // 1. AUCTION DATA (added by the admin, saved in local storage)
 
-const STORAGE_KEY = "bidoraAuctions";
+const STORAGE_KEY = "bideasyAuctions";
+
+function formatDate(timestamp) {
+    const date = new Date(timestamp);
+    const day = String(date.getDate()).padStart(2, "0");
+    const month = String(date.getMonth() + 1).padStart(2, "0");
+    const year = date.getFullYear();
+    return `${day}/${month}/${year}`;
+}
+
+function formatTime(timestamp) {
+    const date = new Date(timestamp);
+    const hours = date.getHours();
+    const hour = hours % 12 || 12;
+    const minute = String(date.getMinutes()).padStart(2, "0");
+    const second = String(date.getSeconds()).padStart(2, "0");
+    const period = hours >= 12 ? "PM" : "AM";
+    return `${hour}:${minute}:${second} ${period}`;
+}
 
 function getAuctions() {
 
@@ -123,11 +141,8 @@ function openAuctionDetails(id) {
     detailType.textContent = auction.category + " / " + auction.variety;
     detailAuctionId.textContent = `#AUC-${String(auction.id).slice(-4)}`;
     detailFormat.textContent = "Open";
-    detailStartDate.textContent = new Date(auction.startTime).toLocaleDateString();
-    detailStartTime.textContent = new Date(auction.startTime).toLocaleTimeString(
-        [],
-        { hour: "2-digit", minute: "2-digit" }
-    );
+    detailStartDate.textContent = formatDate(auction.startTime);
+    detailStartTime.textContent = formatTime(auction.startTime);
     detailStartingPrice.textContent = formatPrice(auction.startPrice);
     detailHighestBidder.textContent = auction.highestBidder || "No bids yet";
     detailTimer.textContent = formatRemainingTime(auction.endTime - Date.now());
@@ -343,7 +358,7 @@ function placeBid(id, inputElement, errorElement) {
     // Admin cannot bid and guests must login first
     if (!loggedUser) {
         alert("Please login to place a bid.");
-        window.location.href = "login.html";
+        window.location.href = "/Online-Bidding/Final/Login/Register/login.html";
         return;
     }
 

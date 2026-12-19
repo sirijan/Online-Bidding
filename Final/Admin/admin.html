@@ -4,79 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BIDORA | Admin Panel</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            max-width: 1000px;
-            margin: 20px auto;
-            padding: 0 15px;
-        }
-
-        h1 {
-            margin-bottom: 5px;
-        }
-
-        form {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 12px;
-            padding: 20px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-        }
-
-        form label {
-            font-size: 14px;
-            font-weight: bold;
-        }
-
-        form input,
-        form select {
-            width: 100%;
-            padding: 9px;
-            margin-top: 4px;
-            box-sizing: border-box;
-        }
-
-        .full {
-            grid-column: 1 / 3;
-        }
-
-        button {
-            padding: 10px 16px;
-            cursor: pointer;
-        }
-
-        #error {
-            color: brown;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 25px;
-            font-size: 14px;
-        }
-
-        th,
-        td {
-            border: 1px solid #ddd;
-            padding: 8px;
-            text-align: left;
-        }
-
-        img {
-            width: 60px;
-            height: 45px;
-            object-fit: cover;
-        }
-
-        .top {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-    </style>
+    <title>BidEasy | Admin Panel</title>
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="/shared-coffee.css">
 </head>
 
 <body>
@@ -87,7 +17,7 @@
             <p>Add products and set the time range. They move to Ongoing and Finished automatically.</p>
         </div>
         <div>
-            <a href="index.html">Home</a> |
+            <a href="/index.html">Home</a> |
             <a href="#" id="logoutLink">Logout</a>
         </div>
     </div>
@@ -120,10 +50,12 @@
         <div>
             <label>Auction Start Time (goes to Ongoing)</label>
             <input type="datetime-local" id="pStart" required>
+            <small>Format: DD/MM/YYYY, HH:MM AM/PM</small>
         </div>
         <div>
             <label>Auction End Time (goes to Finished)</label>
             <input type="datetime-local" id="pEnd" required>
+            <small>Format: DD/MM/YYYY, HH:MM AM/PM</small>
         </div>
         <p id="error" class="full"></p>
         <button type="submit" class="full">Add Product</button>

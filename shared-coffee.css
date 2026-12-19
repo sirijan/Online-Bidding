@@ -1,0 +1,66 @@
+:root {
+    --primary: #7a4e2d;
+    --primary-dark: #3b2a20;
+    --dark: #3b2a20;
+    --muted: #806c5d;
+    --light: #f4ede4;
+    --coffee-card: #fffaf5;
+    --coffee-border: #d8c3a5;
+}
+
+body {
+    background: var(--light);
+    color: var(--dark);
+}
+
+.navbar,
+.bzf-header,
+.total-container,
+.sidebar,
+.products-section,
+.bzf-filter-section,
+.bzf-product-card,
+.footer,
+.bzf-footer {
+    border-color: var(--coffee-border);
+}
+
+.navbar,
+.bzf-header,
+.total-container,
+.sidebar,
+.products-section,
+.bzf-filter-section,
+.bzf-product-card {
+    background: var(--coffee-card);
+}
+
+.page-heading,
+.bzf-hero {
+    background: linear-gradient(135deg, #eadcc9, #f4ede4);
+}
+
+.login-btn,
+.view-btn,
+.category-btn.active,
+.variety-btn.active,
+.start-btn {
+    background: var(--primary) !important;
+}
+
+.small-heading,
+.total-label,
+.total-icon,
+.product-category,
+.nav-links .active,
+.bzf-small-title,
+.bzf-category-tag,
+.bzf-footer h2 span,
+.bzf-logo span {
+    color: var(--primary) !important;
+}
+
+.footer,
+.bzf-footer {
+    background: var(--dark);
+}

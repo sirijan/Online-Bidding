@@ -1,10 +1,10 @@
-const STORAGE_KEY = "bidoraAuctions";
+const STORAGE_KEY = "bideasyAuctions";
 
 // only admin can open this page
 var user = JSON.parse(localStorage.getItem("user") || "null");
 if (!user || user.role !== "admin") {
     alert("Only admin can open this page");
-    window.location.href = "login.html";
+    window.location.href = "/Online-Bidding/Final/Login/Register/login.html";
 }
 
 function getAuctions() {
@@ -14,6 +14,19 @@ function getAuctions() {
 
 function saveAuctions(list) {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+}
+
+function formatDateTime(timestamp) {
+    const date = new Date(timestamp);
+    const day = String(date.getDate()).padStart(2, "0");
+    const month = String(date.getMonth() + 1).padStart(2, "0");
+    const year = date.getFullYear();
+    const hours = date.getHours();
+    const hour = hours % 12 || 12;
+    const minute = String(date.getMinutes()).padStart(2, "0");
+    const second = String(date.getSeconds()).padStart(2, "0");
+    const period = hours >= 12 ? "PM" : "AM";
+    return `${day}/${month}/${year}, ${hour}:${minute}:${second} ${period}`;
 }
 
 function getStatus(a) {
@@ -36,8 +49,8 @@ function showTable() {
 <td><img src="${a.image}" alt="" onerror="this.onerror=null;this.src='${a.image2 || ''}'"></td>
 <td>${a.name}</td>
 <td>${a.category} / ${a.variety}</td>
-<td>${new Date(a.startTime).toLocaleString()}</td>
-<td>${new Date(a.endTime).toLocaleString()}</td>
+<td>${formatDateTime(a.startTime)}</td>
+<td>${formatDateTime(a.endTime)}</td>
 <td>₹${a.startPrice.toLocaleString("en-IN")}</td>
 <td>${status}</td>
 <td>
@@ -109,7 +122,7 @@ document.getElementById("adminTable").addEventListener("click", function (event)
 
 document.getElementById("logoutLink").addEventListener("click", function () {
     localStorage.removeItem("user");
-    window.location.href = "login.html";
+    window.location.href = "/Online-Bidding/Final/Login/Register/login.html";
 });
 
 showTable();

@@ -25,7 +25,7 @@ debugger
             if (parsedUser.role === "admin") {
                 window.location.href = window?.location?.origin + "/Online-Bidding/Final/Admin/admin.html";
             } else {
-                window.location.href = window?.location?.origin + "/Online-Bidding/old/index.html";
+                window.location.href = window?.location?.origin + "/index.html";
             }
 
         } else {

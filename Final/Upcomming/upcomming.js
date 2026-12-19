@@ -1,9 +1,22 @@
 /* =====================================
-BIDORA UPCOMING AUCTIONS
+BIDEASY UPCOMING AUCTIONS
 Products are added by the admin (admin.html)
 ===================================== */
 
-const STORAGE_KEY = "bidoraAuctions";
+const STORAGE_KEY = "bideasyAuctions";
+
+function formatDateTime(timestamp) {
+    const date = new Date(timestamp);
+    const day = String(date.getDate()).padStart(2, "0");
+    const month = String(date.getMonth() + 1).padStart(2, "0");
+    const year = date.getFullYear();
+    const hours = date.getHours();
+    const hour = hours % 12 || 12;
+    const minute = String(date.getMinutes()).padStart(2, "0");
+    const second = String(date.getSeconds()).padStart(2, "0");
+    const period = hours >= 12 ? "PM" : "AM";
+    return `${day}/${month}/${year}, ${hour}:${minute}:${second} ${period}`;
+}
 
 
 // =====================================
@@ -315,9 +328,9 @@ View Details
                     "\nStarting Bid: ₹" +
                     selectedProduct.startPrice.toLocaleString("en-IN") +
                     "\nAuction starts: " +
-                    new Date(selectedProduct.startTime).toLocaleString() +
+                    formatDateTime(selectedProduct.startTime) +
                     "\nAuction ends: " +
-                    new Date(selectedProduct.endTime).toLocaleString()
+                    formatDateTime(selectedProduct.endTime)
                 );
             }
 
@@ -401,12 +414,12 @@ if (loggedUser) {
 
     loginBtn.addEventListener("click", function () {
         localStorage.removeItem("user");
-        window.location.href = "login.html";
+        window.location.href = "/Online-Bidding/Final/Login/Register/login.html";
     });
 
     if (loggedUser.role === "admin") {
         profileBtn.textContent = "Admin Panel";
-        profileBtn.href = "admin.html";
+        profileBtn.href = "/Online-Bidding/Final/Admin/admin.html";
     }
 
 }
@@ -422,3 +435,8 @@ displayProducts();
 updateTimers();
 
 setInterval(updateTimers, 1000);
+setInterval(function () {
+    displayCategories();
+    displayVarieties();
+    displayProducts();
+}, 5000);
