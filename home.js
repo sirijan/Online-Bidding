@@ -90,13 +90,13 @@ if (loggedUser) {
 
     loginBtn.addEventListener("click", function () {
         localStorage.removeItem("user");
-        window.location.href = "/Online-Bidding/Final/Login/Register/login.html";
+        window.location.href = "./Final/Login/Register/login.html";
     });
 
     // Admin gets a link to the admin panel
     if (loggedUser.role === "admin" && profileBtn) {
         profileBtn.textContent = "Admin Panel";
-        profileBtn.href = "/Online-Bidding/Final/Admin/admin.html";
+        profileBtn.href = "./Final/Admin/admin.html";
     }
 
 }

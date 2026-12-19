@@ -358,7 +358,7 @@ function placeBid(id, inputElement, errorElement) {
     // Admin cannot bid and guests must login first
     if (!loggedUser) {
         alert("Please login to place a bid.");
-        window.location.href = "/Online-Bidding/Final/Login/Register/login.html";
+        window.location.href = "../Login/Register/login.html";
         return;
     }
 

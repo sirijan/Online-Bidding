@@ -15,17 +15,15 @@ document.getElementById("loginForm").addEventListener("submit", function (event)
     var password = document.getElementById("password").value;
     var incorrectpass = document.getElementById("incorrectpass");
     var user = localStorage.getItem("user_" + username.toLowerCase());
-debugger
     if (user) {
         var parsedUser = JSON.parse(user);
         if (parsedUser.password === password) {
             localStorage.setItem("user", JSON.stringify(parsedUser));
-             console.log(window.location)
             // admin goes to the admin panel, normal users go to home
             if (parsedUser.role === "admin") {
-                window.location.href = window?.location?.origin + "/Online-Bidding/Final/Admin/admin.html";
+                window.location.href = "../../Admin/admin.html";
             } else {
-                window.location.href = window?.location?.origin + "/index.html";
+                window.location.href = "../../../index.html";
             }
 
         } else {

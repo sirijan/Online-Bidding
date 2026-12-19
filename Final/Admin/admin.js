@@ -4,7 +4,7 @@ const STORAGE_KEY = "bideasyAuctions";
 var user = JSON.parse(localStorage.getItem("user") || "null");
 if (!user || user.role !== "admin") {
     alert("Only admin can open this page");
-    window.location.href = "/Online-Bidding/Final/Login/Register/login.html";
+    window.location.href = "../Login/Register/login.html";
 }
 
 function getAuctions() {
@@ -122,7 +122,7 @@ document.getElementById("adminTable").addEventListener("click", function (event)
 
 document.getElementById("logoutLink").addEventListener("click", function () {
     localStorage.removeItem("user");
-    window.location.href = "/Online-Bidding/Final/Login/Register/login.html";
+    window.location.href = "../Login/Register/login.html";
 });
 
 showTable();

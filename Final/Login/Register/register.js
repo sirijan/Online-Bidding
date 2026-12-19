@@ -24,5 +24,5 @@ document.getElementById("registerForm").addEventListener("submit", function (eve
     };
     localStorage.setItem("user_" + username.toLowerCase(), JSON.stringify(user));
     alert("Registration successful, please login");
-    window.location.href = "/Online-Bidding/Final/Login/Register/login.html";
+    window.location.href = "login.html";
 });
